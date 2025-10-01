@@ -33,10 +33,6 @@ pnpm-debug.log*
 .vscode/
 *.iml
 
-# Migration config
-tools/wingage-migration/migrate-mongo-config.js
-tools/wingage-migration/conversations
-
 out/
 
 CLAUDE.md
